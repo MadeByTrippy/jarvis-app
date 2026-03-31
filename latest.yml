@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: JARVIS-Setup-1.0.0.exe
+    sha512: ApOlf4CnDXiwGpHrwdtIuKGx3ypa8v9KusIBouBIyfEpZ83/4QsLuoPfuJSvZ5BSaCFbRt+g69ZW7QmDKLqNFw==
+    size: 77068735
+path: JARVIS-Setup-1.0.0.exe
+sha512: ApOlf4CnDXiwGpHrwdtIuKGx3ypa8v9KusIBouBIyfEpZ83/4QsLuoPfuJSvZ5BSaCFbRt+g69ZW7QmDKLqNFw==
+releaseDate: '2026-03-31T10:48:37.406Z'
